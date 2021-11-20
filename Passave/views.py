@@ -6,15 +6,15 @@ from .forms import PassaveForm
 @login_required
 def password_view(request):
     obj = Passave.objects.all().first()
-    queryset = Passave.objects.all()
+    qs = Passave.objects.all()
     context = {
         'head': 'Passave - The Password Safe',
         'object' : obj,
-        'list' : queryset,
-        'title' : obj.website_name,
-        'url' : obj.website,
+        'list' : qs,
         'username' : obj.username,
         'password' : obj.password,
+        'title' : obj.website_name,
+        'url' : obj.website,
     }
     return render(request, 'Passave/password_view.html', context)
 

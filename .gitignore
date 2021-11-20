@@ -1,12 +1,9 @@
-Include/
-Scripts/
-Lib/
-
 *.log
 *.pot
 *.pyc
 **/__pycache__/
 **/migrations/
+**/migrations/*.py
 db.sqlite3
 media
 

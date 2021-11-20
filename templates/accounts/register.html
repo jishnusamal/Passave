@@ -3,15 +3,25 @@
 {% block title %} Register {% endblock %}
 
 {% block content %}
-    {% if user.is_authenticated %}
-        <div>
-            <p>You're already logged in. Would you like to <a href='/logout/'>logout</a>?</p>
-        </div>
-    {% else %}
-        <form method="POST">
-            {% csrf_token %}
-            {{ form.as_p }}
-            <button type='submit'>Register</button>
-        </form>
-    {% endif %}
+    <div class='container-fluid'>
+        <h1>Registration Form</h1><br>
+        {% if form.errors %}
+        {% endif %}
+        {% if user.is_authenticated %}
+            <div>
+                <p>You're already logged in. Would you like to <a href='/account/logout/'>logout</a>?</p>
+            </div>
+        {% else %}
+            <form method="POST">
+                {% csrf_token %}
+                {{ form.username.label }}
+                {{ form.username }}<br><br>
+                {{ form.password1.label }}
+                {{ form.password1 }}<br><br>
+                {{ form.password2.label }}
+                {{ form.password2 }}<br><br>
+                <button type='submit' class='btn btn-dark'>Register</button>
+            </form>
+        {% endif %}
+    </div>
 {% endblock %}
