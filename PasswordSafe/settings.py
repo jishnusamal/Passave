@@ -26,6 +26,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'Passave',
+    'accounts',
 ]
 
 MIDDLEWARE = [
@@ -39,6 +40,8 @@ MIDDLEWARE = [
 ]
 
 ROOT_URLCONF = 'PasswordSafe.urls'
+
+LOGIN_URL='/account/login/'
 
 TEMPLATES = [
     {

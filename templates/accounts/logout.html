@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    {% if user.is_authenticated %}
+        <form method='POST'>
+            {% csrf_token %}
+            <label>Are you sure you want to logout?</label>
+            <input type='submit' value='Yes, logout'>
+        </form>
+    {% else %}
+        <p>You are not logged in! Please <a href='/account/login/'>login</a>.</p>
+    {% endif %}
+{% endblock content %}
