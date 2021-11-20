@@ -1,0 +1,16 @@
+Include/
+Scripts/
+Lib/
+
+*.log
+*.pot
+*.pyc
+__pycache__
+db.sqlite
+media
+
+.env
+.venv
+env/
+venv/
+ENV/
