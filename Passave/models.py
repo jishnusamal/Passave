@@ -1,5 +1,6 @@
 from django.db import models
 
+
 class Passave(models.Model):
     website_name = models.CharField(max_length=50)
     website = models.URLField()
