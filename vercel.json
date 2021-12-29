@@ -1,13 +1,13 @@
 {
     "builds": [{
-        "src": "Passave/wsgi.py",
+        "src": "PasswordSafe/wsgi.py",
         "use": "@ardnt/vercel-python-wsgi",
         "config": { "maxLambdaSize": "15mb" }
     }],
     "routes": [
         {
             "src": "/(.*)",
-            "dest": "Passave/wsgi.py"
+            "dest": "PasswordSafe/wsgi.py"
         }
     ]
 }
